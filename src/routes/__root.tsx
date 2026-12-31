@@ -16,6 +16,7 @@ import appCss from "../styles.css?url";
 import { Toaster } from "@/components/ui/sonner";
 import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/sheet";
 import { Container, buttonStyles } from "@/components/site/primitives";
+import { ProjectAssistant } from "@/components/site/project-assistant";
 import { localeFromPath, localeInfo, locales, localizedPath, ui, type Locale } from "@/lib/i18n";
 
 function NotFoundComponent() {
@@ -333,7 +334,8 @@ function RootComponent() {
         </main>
         <Footer />
       </div>
-      <Toaster position="bottom-right" richColors />
+      <ProjectAssistant />
+      <Toaster position="top-right" richColors />
     </QueryClientProvider>
   );
 }

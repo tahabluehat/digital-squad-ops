@@ -1,0 +1,107 @@
+{
+  "whatsappNumber": "212625291897",
+  "maxDetails": 500,
+  "needs": ["team", "product", "consulting", "other"],
+  "timings": ["asap", "soon", "planning"],
+  "locales": {
+    "en": {
+      "title": "DigitalSquad",
+      "subtitle": "Project assistant",
+      "open": "Open the project assistant",
+      "close": "Close the assistant",
+      "back": "Back",
+      "edit": "Edit",
+      "step": "Step {n} of 3",
+      "questions": ["Hello! How can we help you?", "When would you like to start?", "Any detail to share with us?"],
+      "needs": { "team": "Strengthen my team", "product": "Build a product", "consulting": "Consulting & audit", "other": "Other request" },
+      "timings": { "asap": "As soon as possible", "soon": "In 1 to 3 months", "planning": "I'm preparing my project" },
+      "placeholders": {
+        "team": "E.g. a senior React developer for a 3-month assignment.",
+        "product": "E.g. a booking mobile app, with a first version in 4 months.",
+        "consulting": "E.g. an audit of our architecture before we scale up.",
+        "other": "E.g. a question about how you work."
+      },
+      "optional": "optional",
+      "summary": "Your answers",
+      "summaryNeed": "Need",
+      "summaryTiming": "Start",
+      "whatsapp": "Continue on WhatsApp",
+      "note": "Your message will be prefilled. You can edit it before sending.",
+      "contactLink": "Prefer the contact form?",
+      "message": {
+        "greeting": "Hello DigitalSquad,",
+        "intro": "I'm contacting you from your website.",
+        "need": "My need: ",
+        "timing": "Preferred start: ",
+        "details": "Details: ",
+        "closing": "Can we discuss it?"
+      }
+    },
+    "fr": {
+      "title": "DigitalSquad",
+      "subtitle": "Assistant projet",
+      "open": "Ouvrir l’assistant projet",
+      "close": "Fermer l’assistant",
+      "back": "Retour",
+      "edit": "Modifier",
+      "step": "Étape {n} sur 3",
+      "questions": ["Bonjour ! Comment pouvons-nous vous aider ?", "Quand souhaitez-vous démarrer ?", "Un détail à nous partager ?"],
+      "needs": { "team": "Renforcer mon équipe", "product": "Développer un produit", "consulting": "Conseil & audit", "other": "Autre demande" },
+      "timings": { "asap": "Dès que possible", "soon": "Dans 1 à 3 mois", "planning": "Je prépare mon projet" },
+      "placeholders": {
+        "team": "Ex. : un développeur React senior pour une mission de 3 mois.",
+        "product": "Ex. : une application mobile de réservation, avec une première version dans 4 mois.",
+        "consulting": "Ex. : un audit de notre architecture avant une montée en charge.",
+        "other": "Ex. : une question sur votre façon de travailler."
+      },
+      "optional": "facultatif",
+      "summary": "Vos réponses",
+      "summaryNeed": "Besoin",
+      "summaryTiming": "Démarrage",
+      "whatsapp": "Continuer sur WhatsApp",
+      "note": "Votre message sera prérempli. Vous pourrez le modifier avant de l’envoyer.",
+      "contactLink": "Vous préférez le formulaire de contact ?",
+      "message": {
+        "greeting": "Bonjour DigitalSquad,",
+        "intro": "Je vous contacte depuis votre site.",
+        "need": "Mon besoin : ",
+        "timing": "Démarrage souhaité : ",
+        "details": "Précisions : ",
+        "closing": "Pouvons-nous en discuter ?"
+      }
+    },
+    "ar": {
+      "title": "DigitalSquad",
+      "subtitle": "مساعد المشاريع",
+      "open": "فتح مساعد المشاريع",
+      "close": "إغلاق المساعد",
+      "back": "رجوع",
+      "edit": "تعديل",
+      "step": "الخطوة {n} من 3",
+      "questions": ["مرحباً! كيف يمكننا مساعدتكم؟", "متى تودون البدء؟", "هل من تفصيل تودون مشاركته؟"],
+      "needs": { "team": "تعزيز فريقي", "product": "تطوير منتج", "consulting": "استشارة وتدقيق", "other": "طلب آخر" },
+      "timings": { "asap": "في أقرب وقت ممكن", "soon": "خلال شهر إلى 3 أشهر", "planning": "أُحضّر مشروعي" },
+      "placeholders": {
+        "team": "مثال: مطوّر React خبير لمهمة مدتها 3 أشهر.",
+        "product": "مثال: تطبيق جوال للحجز، مع نسخة أولى خلال 4 أشهر.",
+        "consulting": "مثال: تدقيق بنيتنا التقنية قبل التوسع.",
+        "other": "مثال: سؤال عن طريقة عملكم."
+      },
+      "optional": "اختياري",
+      "summary": "إجاباتكم",
+      "summaryNeed": "الحاجة",
+      "summaryTiming": "البدء",
+      "whatsapp": "المتابعة عبر واتساب",
+      "note": "ستكون رسالتكم مكتوبة مسبقاً، ويمكنكم تعديلها قبل الإرسال.",
+      "contactLink": "تفضلون نموذج الاتصال؟",
+      "message": {
+        "greeting": "مرحباً DigitalSquad،",
+        "intro": "أتواصل معكم عبر موقعكم.",
+        "need": "حاجتي: ",
+        "timing": "موعد البدء المطلوب: ",
+        "details": "تفاصيل: ",
+        "closing": "هل يمكننا مناقشة ذلك؟"
+      }
+    }
+  }
+}

@@ -37,6 +37,23 @@ function t(string $key): string
     return (string) (($GLOBALS['ds_translations'][$key] ?? null) ?: $key);
 }
 
+/** Project assistant settings for one language, read from lang/assistant.json. */
+function assistant_config(string $locale): ?array
+{
+    $file = APP_ROOT . '/lang/assistant.json';
+    $data = is_file($file) ? json_decode((string) file_get_contents($file), true) : null;
+    if (!is_array($data) || empty($data['locales'][$locale]) || empty($data['whatsappNumber'])) {
+        return null;
+    }
+    return [
+        'whatsappNumber' => (string) $data['whatsappNumber'],
+        'maxDetails' => (int) ($data['maxDetails'] ?? 500),
+        'needs' => $data['needs'] ?? [],
+        'timings' => $data['timings'] ?? [],
+        'copy' => $data['locales'][$locale],
+    ];
+}
+
 function locale_url(string $path = '', ?string $locale = null): string
 {
     $locale = $locale ?? current_locale();

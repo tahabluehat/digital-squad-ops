@@ -352,3 +352,19 @@ html[dir="rtl"] .directional { transform: scaleX(-1); }
     transform: scale(1.06);
   }
 }
+
+/* Project assistant: discreet entrance, none when motion is reduced. */
+@keyframes assistant-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+.assistant-panel {
+  animation: assistant-in var(--ds-duration-normal) var(--ds-ease);
+}
+@media (prefers-reduced-motion: reduce) {
+  .assistant-panel {
+    animation: none;
+  }
+}
